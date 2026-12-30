@@ -1,6 +1,6 @@
 # Define provider configuration
 provider "google" {
-  credentials = file("C:\\Users\\bikrams\\infraoptimize2023-62ae5bce0d52.json") # Service Account key path
+  # Use Application Default Credentials outside the repository.
   project     = "infraoptimize2023"
   region      = "us-central1"
 }

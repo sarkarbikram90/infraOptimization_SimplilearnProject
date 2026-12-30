@@ -1,0 +1,23 @@
+# Machine-specific Terraform data and credentials
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+terraform_state.txt
+.terraform.tfstate.lock.info
+crash.log
+crash.*.log
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*service-account*.json
+*service_account*.json
+*credentials*.json
+*key*.json
+gha-creds-*.json
+# Keep .terraform.lock.hcl under source control.
